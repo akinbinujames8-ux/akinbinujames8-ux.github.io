@@ -140,3 +140,11 @@ anyclip.com, 001te00000miqe3iac, RESELLER
 triplelift.com, 424, RESELLER, 6c33edb13117fd86
 plusoneads.com, startio, RESELLER
 pubmatic.com, 168697, RESELLER, 5d62403b186f2ace
+conversantmedia.com, 100339, RESELLER, 03113cd04947736d
+rubiconproject.com, 24400, DIRECT, 0bfd66d529a55807
+target.my.com, 13033031, RESELLER
+acexchange.co.kr, 1746357004, RESELLER
+appnexus.com, 7597, RESELLER, f5ab79cb980f11d1
+zmaticoo.com, 114122, RESELLER
+pubmatic.com, 160145, RESELLER, 5d62403b186f2ace
+taurusx.com, 80067, RESELLER
